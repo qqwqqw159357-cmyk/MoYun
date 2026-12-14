@@ -1,0 +1,15 @@
+# 构建产物（仓库里已放一份发版 APK，构建目录不入库）
+build/
+
+# 签名密钥：绝对不要提交
+keystore.jks
+*.jks
+*.keystore
+
+# 本地配置与日志
+moyun_config.json
+*.log
+
+# 系统杂项
+.DS_Store
+Thumbs.db

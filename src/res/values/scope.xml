@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 推荐作用域：模块安装后 LSPosed 默认勾选微信 -->
+    <string-array name="xposedscope">
+        <item>com.tencent.mm</item>
+    </string-array>
+</resources>

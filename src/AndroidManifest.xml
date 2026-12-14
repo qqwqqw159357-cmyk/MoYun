@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.moyun.ink"
+    android:versionCode="2"
+    android:versionName="1.1.0">
+
+    <uses-sdk
+        android:minSdkVersion="26"
+        android:targetSdkVersion="34" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:label="墨韵"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.NoActionBar">
+
+        <activity
+            android:name=".ConfigActivity"
+            android:exported="true"
+            android:label="墨韵">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ProviderActivity"
+            android:exported="false"
+            android:label="模型提供商" />
+
+        <activity
+            android:name=".ProviderEditActivity"
+            android:exported="false"
+            android:label="编辑提供商" />
+
+        <provider
+            android:name=".ConfigProvider"
+            android:authorities="com.moyun.ink.config"
+            android:exported="true" />
+
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true" />
+        <meta-data
+            android:name="xposeddescription"
+            android:value="按你的说话习惯起草聊天回复 · 作者 枫" />
+        <meta-data
+            android:name="xposedminversion"
+            android:value="93" />
+        <!-- 推荐作用域：LSPosed 安装后会自动勾选微信 -->
+        <meta-data
+            android:name="xposedscope"
+            android:resource="@array/xposedscope" />
+    </application>
+</manifest>
